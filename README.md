@@ -1,5 +1,5 @@
 
-# 📘 EXCEL ESTOQUE SIMPLES - GUIA RÁPIDO (Versão Final)
+# 📘 EXCEL ESTOQUE SIMPLES - GUIA RÁPIDO
 
 Bem-vindo ao seu sistema de gestão automatizada. Basta seguir estas 3 etapas no seu dia a dia.
 
@@ -30,7 +30,7 @@ Esta é a aba de trabalho diário.
 1.  **DATA e QTDE.:** Insira a data e a quantidade.
 2.  **TIPO:** Use a **Lista Suspensa** para escolher **COMPRA** ou **VENDA**.
 3.  **PRODUTO:** Use a **Lista Suspensa** para selecionar o produto.
-4.  **FORNECEDOR (Novo Recurso!):**
+4.  **FORNECEDOR:**
     * **Se TIPO for COMPRA:** A **Lista Suspensa de Fornecedores aparecerá**. Selecione o nome ou deixe o campo vazio (se o fornecedor não for rastreado).
     * **Se TIPO for VENDA:** O campo **ficará inativo** e deve ser deixado em branco.
 
