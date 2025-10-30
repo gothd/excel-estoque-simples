@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Leia-me - Excel Estoque Simples</title>
+    <title>Guia do usuário - Excel Estoque Simples</title>
     <meta http-equiv="Content-type" content="text/html;charset=UTF-8" />
 
     <style>
@@ -352,6 +352,8 @@
       code {
         font-size: 14px;
         line-height: 19px;
+        padding: 2px 4px;
+        border-radius: 4px;
       }
 
       /* for inline code */
@@ -381,145 +383,238 @@
             : "default",
       });
     </script>
-    <h1
-      id="%F0%9F%93%98-excel-estoque-simples---guia-r%C3%A1pido-vers%C3%A3o-final"
-    >
-      📘 EXCEL ESTOQUE SIMPLES - GUIA RÁPIDO (Versão Final)
+    <h1 id="%F0%9F%93%98-guia-do-usu%C3%A1rio-sistema-de-gest%C3%A3o-de-varejo">
+      📘 GUIA DO USUÁRIO: SISTEMA DE GESTÃO DE VAREJO
     </h1>
-    <h2 id="%F0%9F%93%8C-as-3-regras-de-ouro-o-que-nunca-fazer">
-      📌 As 3 Regras de Ouro (O que NUNCA fazer)
+    <p>
+      <strong>Versão:</strong> 1.2 (Compatível com Excel 365 / Excel Online)
+    </p>
+    <p>
+      Este guia orienta sobre como utilizar e configurar seu sistema
+      automatizado de controle de estoque, compras e vendas.
+    </p>
+    <h2 id="1-in%C3%ADcio-r%C3%A1pido-e-importa%C3%A7%C3%A3o">
+      1. INÍCIO RÁPIDO E IMPORTAÇÃO
     </h2>
+    <h3 id="a-para-usu%C3%A1rios-do-excel-365--excel-online">
+      A. Para Usuários do Excel 365 / Excel Online:
+    </h3>
     <ol>
+      <li><strong>Acessar:</strong> Faça login no seu portal Microsoft 365.</li>
+      <li>
+        <strong>Abrir Arquivo:</strong> Clique em
+        <strong><code>Arquivo &gt; Abrir</code></strong> (ou
+        <strong><code>Carregar</code></strong
+        >) e selecione este arquivo <code>.xlsx</code>.
+      </li>
+      <li>
+        <strong>Sincronização:</strong> O Excel Online garantirá que todas as
+        fórmulas dinâmicas e Validações de Dados funcionem corretamente.
+      </li>
+    </ol>
+    <h3 id="b-regras-essenciais-para-evitar-erros">
+      B. Regras Essenciais (Para evitar erros):
+    </h3>
+    <ul>
       <li>
         <strong>NÃO</strong> altere ou apague o conteúdo das
-        <strong>colunas de fundo colorido</strong>. Elas contêm fórmulas
-        automáticas.
+        <strong>colunas de fundo colorido</strong> nas abas de movimentação
+        (elas contêm fórmulas automáticas).
       </li>
-      <li><strong>NÃO</strong> renomeie as abas.</li>
+      <li>
+        <strong>NÃO</strong> use a tecla <code>Delete</code> nas colunas de
+        fórmula (mesmo que a célula esteja vazia). Para limpar dados, use
+        <code>Delete</code> <strong>apenas</strong> nas colunas de entrada
+        (brancas).
+      </li>
       <li>
         <strong>NÃO</strong> insira novos produtos
         <strong>diretamente</strong> na aba <code>Movimentações</code>.
-      </li>
-    </ol>
-    <hr />
-    <h2 id="%F0%9F%9F%A2-fluxo-de-trabalho-3-etapas-simples">
-      🟢 FLUXO DE TRABALHO: 3 ETAPAS SIMPLES
-    </h2>
-    <h3 id="etapa-1-configura%C3%A7%C3%A3o-e-cadastro">
-      ETAPA 1: CONFIGURAÇÃO E CADASTRO
-    </h3>
-    <h4 id="configura%C3%A7%C3%A3o-aba-painel">
-      <strong>Configuração (Aba <code>Painel</code>):</strong>
-    </h4>
-    <ol>
-      <li>
-        <strong>Margem de Lucro (ROI):</strong> Na célula <strong>A2</strong>,
-        ajuste a <strong>Margem de Lucro Geral</strong> (ROI) que você deseja
-        (Ex: digite <code>0,5</code> para 50%).
-        <ul>
-          <li>
-            <em
-              >Esta margem (nomeada <code>MargemLucroGeral</code>) calcula a
-              <strong><code>SUGESTÃO DE VENDA</code></strong> na aba
-              Movimentações.</em
-            >
-          </li>
-        </ul>
-      </li>
-      <li>
-        <strong>Estoque Mínimo (Alerta):</strong> Na célula
-        <strong>K2</strong> (próximo ao título
-        <strong><code>⚠️ PRODUTOS EM ALERTA DE REPOSIÇÃO</code></strong
-        >), defina o <strong>Estoque Mínimo</strong> desejado (Ex:
-        <code>5</code> unidades).
-        <ul>
-          <li>
-            <em
-              >Este valor (nomeado <code>EstoqueMinimo</code>) define o limite
-              que dispara o alerta na lista de reposição.</em
-            >
-          </li>
-        </ul>
-      </li>
-    </ol>
-    <h4 id="cadastros"><strong>Cadastros:</strong></h4>
-    <ul>
-      <li>
-        <strong>Produtos (Aba <code>Cadastro</code>):</strong> Preencha
-        <strong><code>NOME DO PRODUTO</code></strong> e preços.
-      </li>
-      <li>
-        <strong>Fornecedores (Aba <code>Fornecedores</code>):</strong> Preencha
-        <strong><code>NOME DO FORNECEDOR</code></strong
-        >.
+        Cadastre-os primeiro na aba <code>Cadastro</code>.
       </li>
     </ul>
     <hr />
-    <h3 id="etapa-2-registrar-compras-e-vendas-aba-movimenta%C3%A7%C3%B5es">
-      ETAPA 2: REGISTRAR COMPRAS E VENDAS (Aba <code>Movimentações</code>)
-    </h3>
-    <ol>
-      <li>
-        <strong>TIPO:</strong> Use a Lista Suspensa para escolher
-        <strong>COMPRA</strong> ou <strong>VENDA</strong>.
-      </li>
-      <li>
-        <strong>PRODUTO:</strong> Use a Lista Suspensa para selecionar o
-        produto.
-      </li>
-      <li>
-        <strong>FORNECEDOR:</strong> A <strong>Lista Suspensa</strong> só
-        aparece se o <strong><code>TIPO</code></strong> for
-        <strong>COMPRA</strong>.
-      </li>
-      <li>
-        <strong><code>SUGESTÃO DE VENDA</code>:</strong> Coluna preenchida
-        automaticamente com o preço de venda recomendado (ROI).
-      </li>
-      <li>
-        <strong><code>FORMA PAGAMENTO</code>:</strong> Escolha uma opção da
-        Lista Suspensa. Não é permitido digitar valores inválidos.
-      </li>
-    </ol>
+    <h2 id="2-configura%C3%A7%C3%A3o-inicial-aba-painel">
+      2. CONFIGURAÇÃO INICIAL (Aba <code>Painel</code>)
+    </h2>
+    <p>
+      A aba <strong><code>Painel</code></strong> contém as duas variáveis
+      mestras que controlam o sistema:
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th style="text-align: left">Variável</th>
+          <th style="text-align: left">Célula</th>
+          <th style="text-align: left">Objetivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="text-align: left">
+            <strong><code>MargemLucroGeral</code></strong>
+          </td>
+          <td style="text-align: left"><strong>A2</strong></td>
+          <td style="text-align: left">
+            Define o Retorno sobre o Investimento (ROI) desejado. (Ex: Digite
+            <code>0,45</code> para 45%). Este valor calcula a
+            <strong><code>SUGESTÃO DE VENDA</code></strong> em Movimentações.
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: left">
+            <strong><code>EstoqueMinimo</code></strong>
+          </td>
+          <td style="text-align: left"><strong>K2</strong></td>
+          <td style="text-align: left">
+            Define o limite mínimo de estoque para disparo do alerta. Se o saldo
+            de um produto cair abaixo deste número, ele aparecerá em
+            <strong><code>⚠️ PRODUTOS EM ALERTA DE REPOSIÇÃO</code></strong
+            >.
+          </td>
+        </tr>
+      </tbody>
+    </table>
     <hr />
-    <h3 id="etapa-3-analisar-resultados-abas-painel-e-relat%C3%B3rio-mensal">
-      ETAPA 3: ANALISAR RESULTADOS (Abas <code>Painel</code> e
-      <code>Relatório Mensal</code>)
+    <h2 id="3-fluxo-de-trabalho-di%C3%A1rio-aba-movimenta%C3%A7%C3%B5es">
+      3. FLUXO DE TRABALHO DIÁRIO (Aba <code>Movimentações</code>)
+    </h2>
+    <h3 id="a-valida%C3%A7%C3%B5es-e-automa%C3%A7%C3%B5es">
+      A. Validações e Automações
     </h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="text-align: left">Coluna</th>
+          <th style="text-align: left">Nome</th>
+          <th style="text-align: left">Função</th>
+          <th style="text-align: left">Alerta de Erro</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="text-align: left"><strong>TIPO (B)</strong></td>
+          <td style="text-align: left"><code>TIPO</code></td>
+          <td style="text-align: left">
+            Lista Suspensa. Escolha <strong>COMPRA</strong> ou
+            <strong>VENDA</strong>.
+          </td>
+          <td style="text-align: left">N/A</td>
+        </tr>
+        <tr>
+          <td style="text-align: left"><strong>FORNECEDOR (D)</strong></td>
+          <td style="text-align: left"><code>FORNECEDOR</code></td>
+          <td style="text-align: left">
+            Lista Suspensa. <strong>Aparece somente</strong> se o
+            <code>TIPO</code> for <strong>COMPRA</strong>.
+          </td>
+          <td style="text-align: left">
+            Permite deixar em branco para flexibilidade.
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: left"><strong>QTDE. (E)</strong></td>
+          <td style="text-align: left"><code>Quantidade</code></td>
+          <td style="text-align: left">
+            <strong>AVISO DE SEGURANÇA:</strong> Se o <code>TIPO</code> for
+            <strong>VENDA</strong> e você digitar uma quantidade
+            <strong>menor</strong> que o
+            <strong><code>ÚLTIMO CUSTO</code></strong> (Coluna I), a célula
+            ficará destacada.
+            <em
+              >Lembre-se: O custo não pode ser maior que a venda, e a quantidade
+              não deve ser menor que o custo unitário (Se for uma venda
+              completa).</em
+            >
+          </td>
+          <td style="text-align: left">
+            Destaca a célula se a venda é menor que o custo unitário.
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: left"><strong>CUSTO UNIT. (F)</strong></td>
+          <td style="text-align: left"><code>CUSTO UNIT.</code></td>
+          <td style="text-align: left">
+            Se o <code>TIPO</code> for <strong>COMPRA</strong>, alerta (destaque
+            amarelo) se o custo digitado for <strong>diferente</strong> do valor
+            na aba <code>Cadastro</code>.
+          </td>
+          <td style="text-align: left">Destaca a célula.</td>
+        </tr>
+        <tr>
+          <td style="text-align: left">
+            <strong>SUGESTÃO DE VENDA (J)</strong>
+          </td>
+          <td style="text-align: left"><code>SUGESTÃO</code></td>
+          <td style="text-align: left">
+            <strong>CÁLCULO AUTOMÁTICO.</strong> Não edite. Retorna o
+            <code>CUSTO UNIT.</code> + <code>MargemLucroGeral</code>.
+          </td>
+          <td style="text-align: left">N/A</td>
+        </tr>
+        <tr>
+          <td style="text-align: left"><strong>FORMA PAGAMENTO (N)</strong></td>
+          <td style="text-align: left"><code>PAGAMENTO</code></td>
+          <td style="text-align: left">Lista Suspensa de opções fixas.</td>
+          <td style="text-align: left">
+            <strong>Bloqueia</strong> a entrada se o valor não estiver na lista.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <hr />
+    <h3 id="b-l%C3%B3gica-da-formata%C3%A7%C3%A3o-condicional-corrigida">
+      B. Lógica da Formatação Condicional (Corrigida)
+    </h3>
+    <p>
+      A FC na coluna <strong><code>QTDE.</code></strong> (F) foi corrigida para
+      usar as referências relativas.
+    </p>
+    <p>
+      <strong>Fórmula Aplicada:</strong>
+      <code>=E($B2=&quot;VENDA&quot;; $F2&lt;$I2)</code>
+    </p>
     <ul>
       <li>
-        <strong>Aba <code>Painel</code>:</strong>
-        <ul>
-          <li>
-            Visualize o lucro, estoque e as duas variáveis de configuração
-            (<strong>Margem de Lucro Geral</strong> e
-            <strong>Estoque Mínimo</strong>).
-          </li>
-          <li>
-            Consulte a lista
-            <strong><code>⚠️ PRODUTOS EM ALERTA DE REPOSIÇÃO</code></strong>
-            para saber quais itens estão abaixo do limite configurado em K2.
-          </li>
-        </ul>
-      </li>
-      <li>
-        <strong>Aba <code>Relatório Mensal</code>:</strong> Acompanhe o resumo
-        financeiro por mês e o relatório de custos por fornecedor.
+        <strong>O que significa:</strong> Se você registra uma
+        <strong>VENDA</strong> (<code>$B2=&quot;VENDA&quot;</code>) e a
+        <strong><code>QTDE.</code></strong> (F2) for <strong>menor</strong> que
+        o valor do <strong><code>ÚLTIMO CUSTO</code></strong> (I2), a célula em
+        F2 será destacada.
       </li>
     </ul>
     <hr />
-    <h2 id="%F0%9F%94%92-como-enviar-para-a-contabilidade">
-      🔒 COMO ENVIAR PARA A CONTABILIDADE
-    </h2>
+    <h2 id="4-relat%C3%B3rios-e-fechamento">4. RELATÓRIOS E FECHAMENTO</h2>
+    <ul>
+      <li>
+        <strong>Aba <code>Cadastro</code>:</strong> Mantenha os preços e
+        informações dos produtos atualizados.
+      </li>
+      <li>
+        <strong>Aba <code>Relatório Mensal</code>:</strong> Use a
+        <strong>Lista Suspensa</strong> na coluna
+        <strong><code>NOME DO FORNECEDOR</code></strong> para filtrar os custos
+        e compras totais por fornecedor.
+      </li>
+    </ul>
+    <h3 id="%F0%9F%94%92-envio-para-contabilidade">
+      🔒 ENVIO PARA CONTABILIDADE
+    </h3>
     <ol>
-      <li><strong>CRIAR CÓPIA:</strong> Duplique o arquivo.</li>
+      <li><strong>CRIAR CÓPIA:</strong> Salve uma cópia do arquivo.</li>
       <li>
         <strong>COLAR VALORES:</strong> Copie o conteúdo da aba
         <strong><code>Relatório Mensal</code></strong> e cole como
-        <strong>Valores</strong> em uma nova aba.
+        <strong>Valores</strong> em uma nova aba para remover todas as fórmulas.
       </li>
-      <li><strong>LIMPAR:</strong> Exclua as outras abas da cópia.</li>
-      <li><strong>ENVIAR:</strong> Salve e envie o arquivo.</li>
+      <li>
+        <strong>LIMPAR:</strong> Exclua as abas não necessárias (ex:
+        <code>Movimentações</code>, <code>Cadastro</code>) da cópia.
+      </li>
+      <li>
+        <strong>ENVIAR:</strong> Envie o arquivo seguro com apenas dados de
+        fechamento.
+      </li>
     </ol>
   </body>
 </html>
