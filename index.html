@@ -352,8 +352,6 @@
       code {
         font-size: 14px;
         line-height: 19px;
-        padding: 2px 4px;
-        border-radius: 4px;
       }
 
       /* for inline code */
@@ -388,10 +386,6 @@
     >
       📘 EXCEL ESTOQUE SIMPLES - GUIA RÁPIDO (Versão Final)
     </h1>
-    <p>
-      Bem-vindo ao seu sistema de gestão automatizada. Basta seguir estas 3
-      etapas no seu dia a dia.
-    </p>
     <h2 id="%F0%9F%93%8C-as-3-regras-de-ouro-o-que-nunca-fazer">
       📌 As 3 Regras de Ouro (O que NUNCA fazer)
     </h2>
@@ -401,73 +395,90 @@
         <strong>colunas de fundo colorido</strong>. Elas contêm fórmulas
         automáticas.
       </li>
-      <li>
-        <strong>NÃO</strong> renomeie as abas (<code>Cadastro</code>,
-        <code>Movimentações</code>, <code>Fornecedores</code>, etc.).
-      </li>
+      <li><strong>NÃO</strong> renomeie as abas.</li>
       <li>
         <strong>NÃO</strong> insira novos produtos
         <strong>diretamente</strong> na aba <code>Movimentações</code>.
-        Cadastre-os primeiro na aba <code>Cadastro</code>.
       </li>
     </ol>
     <hr />
     <h2 id="%F0%9F%9F%A2-fluxo-de-trabalho-3-etapas-simples">
       🟢 FLUXO DE TRABALHO: 3 ETAPAS SIMPLES
     </h2>
-    <h3 id="etapa-1-cadastro-inicial-abas-cadastro-e-fornecedores">
-      ETAPA 1: CADASTRO INICIAL (Abas <code>Cadastro</code> e
-      <code>Fornecedores</code>)
+    <h3 id="etapa-1-configura%C3%A7%C3%A3o-e-cadastro">
+      ETAPA 1: CONFIGURAÇÃO E CADASTRO
     </h3>
-    <ul>
+    <h4 id="configura%C3%A7%C3%A3o-aba-painel">
+      <strong>Configuração (Aba <code>Painel</code>):</strong>
+    </h4>
+    <ol>
       <li>
-        <strong>Para Produtos (Aba <code>Cadastro</code>):</strong>
+        <strong>Margem de Lucro (ROI):</strong> Na célula <strong>A2</strong>,
+        ajuste a <strong>Margem de Lucro Geral</strong> (ROI) que você deseja
+        (Ex: digite <code>0,5</code> para 50%).
         <ul>
           <li>
-            Preencha o <strong>NOME DO PRODUTO</strong> (Obrigatório),
-            <strong>PREÇO CUSTO (UNID)</strong> e <strong>PREÇO VENDA</strong>.
+            <em
+              >Esta margem (nomeada <code>MargemLucroGeral</code>) calcula a
+              <strong><code>SUGESTÃO DE VENDA</code></strong> na aba
+              Movimentações.</em
+            >
           </li>
         </ul>
       </li>
       <li>
-        <strong>Para Fornecedores (Aba <code>Fornecedores</code>):</strong>
+        <strong>Estoque Mínimo (Alerta):</strong> Na célula
+        <strong>K2</strong> (próximo ao título
+        <strong><code>⚠️ PRODUTOS EM ALERTA DE REPOSIÇÃO</code></strong
+        >), defina o <strong>Estoque Mínimo</strong> desejado (Ex:
+        <code>5</code> unidades).
         <ul>
           <li>
-            Preencha a coluna
-            <strong><code>NOME DO FORNECEDOR</code></strong> (Obrigatório).
+            <em
+              >Este valor (nomeado <code>EstoqueMinimo</code>) define o limite
+              que dispara o alerta na lista de reposição.</em
+            >
           </li>
-          <li>Os campos ENDEREÇO, TELEFONE, CNPJ e E-MAIL são opcionais.</li>
         </ul>
+      </li>
+    </ol>
+    <h4 id="cadastros"><strong>Cadastros:</strong></h4>
+    <ul>
+      <li>
+        <strong>Produtos (Aba <code>Cadastro</code>):</strong> Preencha
+        <strong><code>NOME DO PRODUTO</code></strong> e preços.
+      </li>
+      <li>
+        <strong>Fornecedores (Aba <code>Fornecedores</code>):</strong> Preencha
+        <strong><code>NOME DO FORNECEDOR</code></strong
+        >.
       </li>
     </ul>
     <hr />
     <h3 id="etapa-2-registrar-compras-e-vendas-aba-movimenta%C3%A7%C3%B5es">
       ETAPA 2: REGISTRAR COMPRAS E VENDAS (Aba <code>Movimentações</code>)
     </h3>
-    <p>Esta é a aba de trabalho diário.</p>
     <ol>
-      <li><strong>DATA e QTDE.:</strong> Insira a data e a quantidade.</li>
       <li>
-        <strong>TIPO:</strong> Use a <strong>Lista Suspensa</strong> para
-        escolher <strong>COMPRA</strong> ou <strong>VENDA</strong>.
+        <strong>TIPO:</strong> Use a Lista Suspensa para escolher
+        <strong>COMPRA</strong> ou <strong>VENDA</strong>.
       </li>
       <li>
-        <strong>PRODUTO:</strong> Use a <strong>Lista Suspensa</strong> para
-        selecionar o produto.
+        <strong>PRODUTO:</strong> Use a Lista Suspensa para selecionar o
+        produto.
       </li>
       <li>
-        <strong>FORNECEDOR (Novo Recurso!):</strong>
-        <ul>
-          <li>
-            <strong>Se TIPO for COMPRA:</strong> A
-            <strong>Lista Suspensa de Fornecedores aparecerá</strong>. Selecione
-            o nome ou deixe o campo vazio (se o fornecedor não for rastreado).
-          </li>
-          <li>
-            <strong>Se TIPO for VENDA:</strong> O campo
-            <strong>ficará inativo</strong> e deve ser deixado em branco.
-          </li>
-        </ul>
+        <strong>FORNECEDOR:</strong> A <strong>Lista Suspensa</strong> só
+        aparece se o <strong><code>TIPO</code></strong> for
+        <strong>COMPRA</strong>.
+      </li>
+      <li>
+        <strong><code>SUGESTÃO DE VENDA</code>:</strong> Coluna preenchida
+        automaticamente com o preço de venda recomendado (ROI).
+      </li>
+      <li>
+        <strong><code>FORMA PAGAMENTO</code>:</strong> Escolha uma opção da
+        Lista Suspensa. Não é permitido digitar valores inválidos.
       </li>
     </ol>
     <hr />
@@ -475,36 +486,25 @@
       ETAPA 3: ANALISAR RESULTADOS (Abas <code>Painel</code> e
       <code>Relatório Mensal</code>)
     </h3>
-    <p>Todos os resultados são atualizados automaticamente.</p>
     <ul>
       <li>
         <strong>Aba <code>Painel</code>:</strong>
         <ul>
           <li>
-            Visão geral de lucro, custo e a
-            <strong>Tabela de Alerta</strong> (produtos com estoque baixo).
+            Visualize o lucro, estoque e as duas variáveis de configuração
+            (<strong>Margem de Lucro Geral</strong> e
+            <strong>Estoque Mínimo</strong>).
+          </li>
+          <li>
+            Consulte a lista
+            <strong><code>⚠️ PRODUTOS EM ALERTA DE REPOSIÇÃO</code></strong>
+            para saber quais itens estão abaixo do limite configurado em K2.
           </li>
         </ul>
       </li>
       <li>
-        <strong>Aba <code>Relatório Mensal</code>:</strong>
-        <ul>
-          <li>Acompanhe o resumo financeiro por mês.</li>
-          <li>
-            <strong>Relatório de Compras por Fornecedor:</strong>
-            <ul>
-              <li>
-                <strong>Para pesquisar:</strong> Na coluna
-                <code>NOME DO FORNECEDOR</code>, use a
-                <strong>Lista Suspensa</strong> para selecionar um fornecedor.
-              </li>
-              <li>
-                A coluna <code>TOTAL COMPRADO (R$)</code> será atualizada
-                automaticamente com os custos totais.
-              </li>
-            </ul>
-          </li>
-        </ul>
+        <strong>Aba <code>Relatório Mensal</code>:</strong> Acompanhe o resumo
+        financeiro por mês e o relatório de custos por fornecedor.
       </li>
     </ul>
     <hr />
@@ -512,24 +512,14 @@
       🔒 COMO ENVIAR PARA A CONTABILIDADE
     </h2>
     <ol>
+      <li><strong>CRIAR CÓPIA:</strong> Duplique o arquivo.</li>
       <li>
-        <strong>CRIAR CÓPIA:</strong> Duplique o arquivo Excel original e chame
-        a cópia de <code>Relatorio_Contador_Mês.xlsx</code>.
+        <strong>COLAR VALORES:</strong> Copie o conteúdo da aba
+        <strong><code>Relatório Mensal</code></strong> e cole como
+        <strong>Valores</strong> em uma nova aba.
       </li>
-      <li>
-        <strong>COLAR VALORES:</strong> Na cópia, crie uma aba
-        <code>EXPORTAR - CONTADOR</code>. Copie o conteúdo da aba
-        <strong><code>Relatório Mensal</code></strong> e cole na nova aba usando
-        <strong>Colar Especial &gt; Valores</strong> (isso remove as fórmulas de
-        custo e estoque).
-      </li>
-      <li>
-        <strong>LIMPAR:</strong> Exclua as abas <code>Painel</code>,
-        <code>Cadastro</code>, <code>Movimentações</code> e
-        <code>Fornecedores</code> da cópia.
-      </li>
-      <li><strong>ENVIAR:</strong> Salve e envie o arquivo seguro.</li>
+      <li><strong>LIMPAR:</strong> Exclua as outras abas da cópia.</li>
+      <li><strong>ENVIAR:</strong> Salve e envie o arquivo.</li>
     </ol>
-    <hr />
   </body>
 </html>
